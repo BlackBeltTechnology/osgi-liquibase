@@ -67,14 +67,14 @@ This is a single-module project (no `<modules>` in pom.xml). All code lives unde
 - **OSGi Core** 6.0.0 — module system framework
 - **OSGi Declarative Services** 1.3.0 — component model annotations
 - **SLF4J** 1.7.32 — logging facade
-- **Lombok** 1.18.34 — compile-time code generation (`@Slf4j`, `@RequiredArgsConstructor`, `@NonNull`)
+- **Lombok** 1.18.48 — compile-time code generation (`@Slf4j`, `@RequiredArgsConstructor`, `@NonNull`)
 - **SnakeYAML** 1.13 — YAML parsing for Liquibase (embedded)
 - **Commons Lang** 3.4 — utility library (embedded)
 
 ### Build & Quality
 - **Maven** 3.8.x with Maven Wrapper
 - **Apache Felix Maven Bundle Plugin** 6.0.0 — generates OSGi bundle with embedded dependencies
-- **JaCoCo** 0.8.12 — code coverage
+- **JaCoCo** 0.8.16 — code coverage
 - **SonarQube** — static analysis (develop branch)
 - **Maven Surefire** 3.5.1 — test execution with Java 21 module-system `--add-opens`
 
