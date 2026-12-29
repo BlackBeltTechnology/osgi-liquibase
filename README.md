@@ -110,7 +110,7 @@ graph LR
     subgraph "Provided (Container)"
         OSGI[osgi.core 6.0.0]
         LB_CL[logback-classic 1.5.12]
-        Lombok[lombok 1.18.34]
+        Lombok[lombok 1.18.48]
     end
 
     Bundle[osgi-liquibase] --> LC
